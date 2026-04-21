@@ -97,7 +97,7 @@ inputs = [
 # ---- PREDICTION ----
 st.markdown("---")
 
-if st.button("🚀 Predict Project Domain", use_container_width=True):
+if st.button("🚀 Predict Domain", use_container_width=True):
 
     try:
         data = np.array([inputs])
@@ -108,7 +108,7 @@ if st.button("🚀 Predict Project Domain", use_container_width=True):
 
         st.markdown(f"""
         <div style="background:#020617;padding:30px;border-radius:15px;text-align:center">
-            <h2 style="color:white;">🎯 Predicted  Project Domain</h2>
+            <h2 style="color:white;">🎯 Predicted Domain</h2>
             <h1 style="color:#22c55e;">{result}</h1>
         </div>
         """, unsafe_allow_html=True)
