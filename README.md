@@ -1,6 +1,6 @@
 # ML-Project-Domain-Predictor
 AI Student project Domain Predictor using Machine Learning &amp; Streamlit
-# 🎓 AI Student  Project Domain Predictor
+# 🎓 Student  Project Domain Predictor
 
 This project predicts the best domain for students based on their academic performance and skills.
 
